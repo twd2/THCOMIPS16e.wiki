@@ -1,1 +1,1 @@
-![framework](https://github.com/twd2/THCOMIPS16e/blob/master/doc/control.csv)
+![framework](https://raw.githubusercontent.com/twd2/THCOMIPS16e/master/doc/control.csv)
