@@ -1,1 +1,1 @@
-![framework](https://github.com/twd2/THCOMIPS16e/blob/master/doc/datapath.pdf)
+![framework](https://github.com/twd2/THCOMIPS16e/blob/master/doc/datapath.png)
